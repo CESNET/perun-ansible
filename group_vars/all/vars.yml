@@ -2,7 +2,7 @@
 perun_rpc_git_version: v58.1.0
 perun_rpc_container_version: v58.1.0
 perun_engine_container_version: p_v58.1.0_s_v18.0.1
-perun_apache_container_version: gui_v58.1.0_wui_v6.5.0_ngui_v20.17.0
+perun_apache_container_version: gui_v58.1.0_wui_v6.5.0_ngui_v20.17.0_shibfix
 perun_cli_python_container_version: p_v58.1.0_cli_v1.4.0
 perun_portainer_version: 2.45.4
 
